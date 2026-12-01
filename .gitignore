@@ -1,0 +1,24 @@
+# ---- data ------------------------------------------------------------------
+# Raw and derived CHARLS data are NOT redistributed. See README.md and
+# data/README.md. The placeholder README in data/ is kept.
+data/*
+!data/README.md
+*.dta
+*.sav
+outputs/**/analysis_data_with_class.csv
+outputs/**/baseline_risk_set_with_class.csv
+
+# ---- R artefacts -----------------------------------------------------------
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# ---- logs and scratch ------------------------------------------------------
+*.log
+*.out
+*~
+.DS_Store
+Thumbs.db

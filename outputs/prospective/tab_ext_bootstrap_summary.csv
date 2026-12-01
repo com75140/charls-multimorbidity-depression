@@ -1,0 +1,11 @@
+"metric","value"
+"B",100
+"k_selected_3_pct",25
+"k_selected_4_pct",75
+"corr_prob_mean",0.974643303609938
+"corr_prob_sd",0.0203993607827901
+"max_abs_diff_median",0.174532218427877
+"ari_mean",0.744648545506239
+"ari_sd",0.107534546265616
+"ari_q025",0.528743892639451
+"ari_q975",0.936898902047743
