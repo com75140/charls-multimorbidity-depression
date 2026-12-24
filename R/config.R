@@ -38,7 +38,7 @@ DIR_REVISION    <- file.path(ROOT, "outputs", "revision")
 DIR_OUTPUT      <- file.path(ROOT, "outputs", "exploratory")
 
 # review : predictive-comparison analyses (scripts 13-20): calibration,
-#           nested cross-validation, stability, diagnostics, BCH and
+#           cross-validation with training-fold LCA refitting, stability, diagnostics, BCH and
 #           classification-uncertainty outputs
 DIR_REVIEW      <- file.path(ROOT, "outputs", "review")
 DIR_STRICT      <- file.path(DIR_REVIEW, "strict")
