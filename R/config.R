@@ -37,7 +37,16 @@ DIR_PROSPECTIVE <- file.path(ROOT, "outputs", "prospective")
 DIR_REVISION    <- file.path(ROOT, "outputs", "revision")
 DIR_OUTPUT      <- file.path(ROOT, "outputs", "exploratory")
 
-for (d in c(DIR_PROSPECTIVE, DIR_REVISION, DIR_OUTPUT)) {
+# review : predictive-comparison analyses (scripts 13-20): calibration,
+#           nested cross-validation, stability, diagnostics, BCH and
+#           classification-uncertainty outputs
+DIR_REVIEW      <- file.path(ROOT, "outputs", "review")
+DIR_STRICT      <- file.path(DIR_REVIEW, "strict")
+DIR_EXTRA       <- file.path(DIR_REVIEW, "extra")
+DIR_CALIBRATION <- file.path(DIR_REVIEW, "calibration")
+
+for (d in c(DIR_PROSPECTIVE, DIR_REVISION, DIR_OUTPUT,
+            DIR_STRICT, DIR_EXTRA, DIR_CALIBRATION)) {
   dir.create(d, recursive = TRUE, showWarnings = FALSE)
 }
 

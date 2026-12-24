@@ -48,6 +48,8 @@ repository, except the CHARLS data themselves (see *Data* below).
 │       ├── strict/                     nested CV, calibration, DCA, stability, diagnostics
 │       ├── extra/                      BCH, posterior weighting, start diagnostics
 │       └── calibration/                in-sample calibration
+├── figures/
+│   └── make_fig1.py                    Figure 1 (item-response probabilities; Python/matplotlib)
 ├── data/README.md                      how to obtain CHARLS, and what is excluded
 ├── run_all.R                           runs scripts 05-12 in order
 └── LICENSE
@@ -77,6 +79,11 @@ R 4.6.1 was used for the reported results. Package versions in that run:
 | splines    | base    | restricted cubic spline of the disease count |
 | glmnet     | 4.1-8   | ridge model using the 12 binary indicators |
 
+Figure 1 is drawn by `figures/make_fig1.py`, which needs Python 3 with
+`pandas`, `numpy` and `matplotlib`. It reads
+`outputs/prospective/tab_lca_item_probabilities.csv` and writes
+`outputs/prospective/fig_lca_item_probabilities.png`.
+
 Install any missing package with `install.packages("<name>")`. No package is loaded
 from a non-CRAN source.
 
@@ -104,12 +111,18 @@ Rscript R/19_stability_bootstrap.R
 Rscript R/20_diagnostics.R
 ```
 
-Scripts `05`-`12` resolve paths through `R/config.R`. Scripts `13`-`20` keep the local
-paths used for the submitted run at the top of each file (`OUT`, `STR`, `EXT`, `CAL`);
-edit those few lines to point to your CHARLS working folder and to an output folder
-before running. `18` and `18b` must be run consecutively (`18b` reads the out-of-fold
-predictions written by `18`). `19` uses `STAB_B` (the reported run used 300) and
-`STAB_WORKERS` environment variables and can take 30-60 minutes.
+All scripts `05`-`20` start from the repository root and resolve paths through
+`R/config.R`. Set `CHARLS_DATA_DIR` if the CHARLS `.dta` file is not in
+`<repo>/data/`. Scripts `05` and `18` write the participant-level working files
+(`analysis_data_with_class.csv`, `baseline_risk_set_with_class.csv` and the
+out-of-fold predictions) into `outputs/prospective/` and `outputs/review/strict/`;
+these files are not committed. Scripts `13`-`20` then write their aggregated
+outputs to `outputs/review/strict/`, `outputs/review/extra/` and
+`outputs/review/calibration/`. `18` and `18b` must be run consecutively (`18b`
+reads the out-of-fold predictions written by `18`). `19` uses `STAB_B` (the
+reported run used 300) and `STAB_WORKERS` environment variables and can take
+30-60 minutes. After `05`, Figure 1 can be redrawn with
+`python figures/make_fig1.py`.
 
 On Windows, R may print `Setting LC_COLLATE=C.UTF-8 failed` at startup. This is
 harmless and does not affect any result.
@@ -120,16 +133,16 @@ harmless and does not affect any result.
 
 | Script | Key outputs | Manuscript item |
 |---|---|---|
-| `05_prospective_wave3.R` | `tab0_lca_fit_indices.csv`, `tab_lca_item_probabilities.csv`, `tab_class_names.csv`, `tab_model_sample_sizes.csv`, `tab1_baseline_by_class.csv` | Supplementary S1, Table 1, sample flow |
-| `06_extensions.R` | `tab_ext_auc.csv`, `tab_ext_dca_net_benefit.csv`, `tab_ext_bootstrap_summary.csv`, `tab_ext_mice.csv`, `tab_ext_ipw.csv` | Supplementary S5-S8, Figure 2 |
-| `07_revision_analysis.R` | `tab_rev_poisson_RR_3class.csv`, `tab_rev_logistic_3class.csv`, `tab_rev_poisson_RR_4class.csv`, `tab_rev_class4_item_probabilities.csv`, `tab_rev_auc_comparison.csv` | Table 2, Supplementary S9 and S14 |
-| `08_revision_mice_ipw_poisson.R` | `tab_rev_mice_poisson_RR.csv`, `tab_rev_ipw_poisson_RR.csv`, `tab_rev_ipw_weights.csv` | Supplementary S6 and S7 |
+| `05_prospective_wave3.R` | `tab0_lca_fit_indices.csv`, `tab_lca_item_probabilities.csv`, `tab_class_names.csv`, `tab_model_sample_sizes.csv`, `tab1_baseline_by_class.csv` | Table 1; Supplementary S2, S3, S4, S8; Figure 1 (with `figures/make_fig1.py`) |
+| `06_extensions.R` | `tab_ext_auc.csv`, `tab_ext_dca_net_benefit.csv`, `tab_ext_bootstrap_summary.csv`, `tab_ext_mice.csv`, `tab_ext_ipw.csv` | early AUC/DCA/cox analyses kept for provenance; the bootstrap summary supplies the reference rows of Supplementary S1; superseded for prediction by S7 and Supplementary Figure 1 |
+| `07_revision_analysis.R` | `tab_rev_poisson_RR_3class.csv`, `tab_rev_logistic_3class.csv`, `tab_rev_poisson_RR_4class.csv`, `tab_rev_class4_item_probabilities.csv`, `tab_rev_class4_names.csv` | Table 2; Supplementary S5 and S6 |
+| `08_revision_mice_ipw_poisson.R` | `tab_rev_mice_poisson_RR.csv`, `tab_rev_ipw_poisson_RR.csv`, `tab_rev_ipw_weights.csv` | Supplementary S9 and S10 |
 | `09_sensitivity_ci.R` | `tab_rev_sensitivity_ci.csv` | Table 3 |
-| `10_revision_sensitivity.R` | `tab_rev_c06_cesd12.csv`, `tab_rev_c07_education3.csv`, `tab_rev_c08_smoke_drink3.csv` | Supplementary S10-S12 |
-| `10b_revision_boot_interact.R` | `tab_rev_c11_bootstrap500.csv`, `tab_rev_c14_c17_interaction.csv`, `tab_rev_c14_c17_joint.csv` | Supplementary S8 and S13 |
-| `10c_revision_interaction.R` | interaction tables only | Supplementary S13 |
-| `11_class_posterior_weights.R` | `tab_rev_class_posterior.csv`, `tab_rev_ipw_weight_dist.csv` | Supplementary S1 note, weight distribution |
-| `12_ipw_full.R` | `tab_rev_main_poisson_verify.csv`, `tab_rev_table3_verify.csv`, `tab_rev_ipw_full.csv` | verification of Tables 2, 3 and S7 |
+| `10_revision_sensitivity.R` | `tab_rev_c06_cesd12.csv`, `tab_rev_c07_education3.csv`, `tab_rev_c08_smoke_drink3.csv` | Supplementary S11-S13 |
+| `10b_revision_boot_interact.R` | `tab_rev_c11_bootstrap500.csv`, `tab_rev_c14_c17_interaction.csv`, `tab_rev_c14_c17_joint.csv` | reference row of Supplementary S1; Supplementary S14 |
+| `10c_revision_interaction.R` | interaction tables only | Supplementary S14 |
+| `11_class_posterior_weights.R` | `tab_rev_class_posterior.csv`, `tab_rev_ipw_weight_dist.csv` | class posterior summaries reported in the Results; weight distribution supporting S10 |
+| `12_ipw_full.R` | `tab_rev_main_poisson_verify.csv`, `tab_rev_table3_verify.csv`, `tab_rev_ipw_full.csv` | verification of Tables 2 and 3 and Supplementary S10 |
 
 Scripts `10` and `10b` overlap: `10` fits the three sensitivity models and a
 100-replicate bootstrap, and `10b` refits the bootstrap at 500 replicates and adds the
@@ -152,7 +165,10 @@ kept because it is fast and was used to check the printed values.
 | `20_diagnostics.R` | `strict/tab_diag_*.csv` | exact boundary probabilities, local-independence checks for all 66 pairs, 11-indicator LCA merging lung disease and asthma, included/excluded/lost-to-follow-up characteristics |
 
 The run logs for the reported nested CV, the report script, stability and diagnostics
-are kept alongside the outputs in `outputs/review/strict/`.
+are kept alongside the outputs in `outputs/review/strict/`. Scripts `13`-`20` resolve
+paths through `R/config.R` like scripts `05`-`12`: `OUT` is `outputs/prospective/`,
+`STR` is `outputs/review/strict/`, `EXT` is `outputs/review/extra/` and `CAL` is
+`outputs/review/calibration/`.
 
 ---
 
@@ -263,4 +279,5 @@ only, not the CHARLS data.
 
 ## Contact
 
-Correspondence about the code: *[corresponding author e-mail]*.
+Correspondence about the code should be addressed to the corresponding author listed
+in the manuscript.

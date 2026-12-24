@@ -5,11 +5,12 @@
 #   maxiter=5,000 用于 BIC 类别数选择。种子固定；并行执行。
 #   报告：达到迭代上限次数、每起点是否达全局最大 LL、边界估计、标签对齐、
 #   原始 2,399 人上应用 bootstrap 参数后的 ARI（主）及重抽样样本内 ARI（次）。
-# 输出：output_strict/tab_stability_*.csv
+# 输出：outputs/review/strict/ (STR)tab_stability_*.csv
 # =============================================================================
 suppressPackageStartupMessages({ library(poLCA); library(parallel) })
-OUT <- "C:/Users/Lenovo/WorkBuddy AI/2026-11-24-08-37-23/charls_lca/output_prospective"
-STR <- "C:/Users/Lenovo/WorkBuddy AI/2026-11-24-08-37-23/charls_lca/output_strict"
+source("R/config.R")
+OUT <- DIR_PROSPECTIVE
+STR <- DIR_STRICT
 dir.create(STR, showWarnings = FALSE, recursive = TRUE)
 SEED <- 20261124
 B <- as.integer(Sys.getenv("STAB_B", "300"))

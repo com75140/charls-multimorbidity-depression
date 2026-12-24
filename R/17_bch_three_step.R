@@ -10,8 +10,9 @@
 # 输出：output_extra/tab_bch_three_step.csv、tab_bch_classification_matrix_{Dfull,Dcc}.csv
 # =============================================================================
 suppressPackageStartupMessages({ library(poLCA); library(nleqslv) })
-OUT <- "C:/Users/Lenovo/WorkBuddy AI/2026-11-24-08-37-23/charls_lca/output_prospective"
-EXT <- "C:/Users/Lenovo/WorkBuddy AI/2026-11-24-08-37-23/charls_lca/output_extra"
+source("R/config.R")
+OUT <- DIR_PROSPECTIVE
+EXT <- DIR_EXTRA
 dir.create(EXT, showWarnings = FALSE, recursive = TRUE)
 SEED <- 20261124
 COV <- c("age","female","education","married","urban","smoking","drinking","adl","bmi")

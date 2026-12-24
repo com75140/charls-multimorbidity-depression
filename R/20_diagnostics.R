@@ -4,11 +4,12 @@
 #   (b) 局部独立性：肺病-哮喘共现的观察 vs 条件独立期望，及全部 66 对排序
 #   (c) 呼吸道指标合并（lung OR asthma，11 指标）3 类 LCA 敏感性 + RR
 #   (d) 纳入/缺失协变量/失访三组基线特征
-# 输出：output_strict/tab_diag_*.csv
+# 输出：outputs/review/strict/ (STR)tab_diag_*.csv
 # =============================================================================
 suppressPackageStartupMessages({ library(poLCA); library(sandwich) })
-OUT <- "C:/Users/Lenovo/WorkBuddy AI/2026-11-24-08-37-23/charls_lca/output_prospective"
-STR <- "C:/Users/Lenovo/WorkBuddy AI/2026-11-24-08-37-23/charls_lca/output_strict"
+source("R/config.R")
+OUT <- DIR_PROSPECTIVE
+STR <- DIR_STRICT
 SEED <- 20261124
 LCA_IND <- c("dyslipidemia","diabetes","cancer","lung_disease","liver_disease",
              "heart_disease","stroke","kidney_disease","digestive_disease",

@@ -11,8 +11,9 @@
 suppressPackageStartupMessages({
   library(poLCA); library(sandwich)
 })
-OUT <- "C:/Users/Lenovo/WorkBuddy AI/2026-11-24-08-37-23/charls_lca/output_prospective"
-EXT <- "C:/Users/Lenovo/WorkBuddy AI/2026-11-24-08-37-23/charls_lca/output_extra"
+source("R/config.R")
+OUT <- DIR_PROSPECTIVE
+EXT <- DIR_EXTRA
 dir.create(EXT, showWarnings = FALSE, recursive = TRUE)
 SEED <- 20261124; M_IMP <- 200
 COV <- c("age","female","education","married","urban","smoking","drinking","adl","bmi")

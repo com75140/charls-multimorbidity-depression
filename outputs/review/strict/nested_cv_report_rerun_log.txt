@@ -37,6 +37,7 @@ During startup - Warning messages:
         bcesd_count        count  0.0450843  0.0256988  0.0650014 9.233e-06
        bcesd_class3       class3  0.0555507  0.0331967  0.0779286 1.347e-06
         bcesd_count bcesd_class3  0.0138741  0.0060230  0.0217664 5.368e-04
+ bcesd_count_class3 bcesd_class3  0.0123676  0.0022574  0.0224390 1.761e-02
         ind12_ridge count_spline  0.0058245 -0.0069039  0.0183279 3.745e-01
  delta_brier      db_lo      db_hi
   -0.0037355 -0.0061401 -0.0011816
@@ -56,6 +57,7 @@ During startup - Warning messages:
   -0.0063599 -0.0098093 -0.0029274
   -0.0073509 -0.0108973 -0.0037088
   -0.0027297 -0.0042744 -0.0011059
+  -0.0025331 -0.0045060 -0.0004310
   -0.0014919 -0.0033389  0.0003986
 
 === calibration diffs ===

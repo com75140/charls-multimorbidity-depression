@@ -3,8 +3,9 @@
 #   修正 AUC CI（ci[1], ci[3]）；配对差值；校准十分位与 SFig2；DCA 与 SFig1。
 # =============================================================================
 suppressPackageStartupMessages({ library(pROC); library(ggplot2) })
-OUT <- "C:/Users/Lenovo/WorkBuddy AI/2026-11-24-08-37-23/charls_lca/output_prospective"
-STR <- "C:/Users/Lenovo/WorkBuddy AI/2026-11-24-08-37-23/charls_lca/output_strict"
+source("R/config.R")
+OUT <- DIR_PROSPECTIVE
+STR <- DIR_STRICT
 SEED <- 20261124
 oofd <- read.csv(file.path(STR, "tab_nested_cv_oof_predictions.csv"), check.names = FALSE)
 y <- oofd$y; n <- length(y)
@@ -49,7 +50,7 @@ pairs <- list(
   c("bcesd","cov_only"), c("bcesd_count","bcesd"), c("bcesd_class3","bcesd"),
   c("bcesd_count_class3","bcesd_count"), c("bcesd_count_class3","bcesd"),
   c("bcesd_count","count"), c("bcesd_class3","class3"), c("bcesd_count","bcesd_class3"),
-  c("bcesd_count","bcesd_class3"), c("ind12_ridge","count_spline"))
+  c("bcesd_count_class3","bcesd_class3"), c("ind12_ridge","count_spline"))
 pairs <- unique(pairs)
 get_p <- function(a, b) pROC::roc.test(pROC::roc(y, oof[, a], quiet = TRUE),
                                          pROC::roc(y, oof[, b], quiet = TRUE),
@@ -191,8 +192,8 @@ curves <- do.call(rbind, lapply(names(lab), function(nm) data.frame(threshold = 
 curves <- rbind(curves, data.frame(threshold = thr, net_benefit = nb_all, series = "Treat all"),
                 data.frame(threshold = thr, net_benefit = 0, series = "Treat none"))
 curves$series <- factor(curves$series, levels = c(unname(lab), "Treat all", "Treat none"))
-cols <- setNames(c("#2F5597", "#C00000", "#00A06B", "#808080", "#404040", "#404040"), c(unname(lab), "Treat all", "Treat none"))
-lty <- setNames(c("solid","solid","solid","dashed","dotted","dotted"), c(unname(lab), "Treat all", "Treat none"))
+cols <- setNames(c("#2F5597", "#C00000", "#00A06B", "#808080", "#404040", "#A6A6A6"), c(unname(lab), "Treat all", "Treat none"))
+lty <- setNames(c("solid","solid","solid","dashed","dotted","longdash"), c(unname(lab), "Treat all", "Treat none"))
 bars <- dca_sel[dca_sel$model %in% names(lab) & dca_sel$threshold %in% c(0.10, 0.20, 0.30), ]
 bars$series <- factor(lab[bars$model], levels = levels(curves$series))
 dodge <- setNames(c(-0.0075, -0.0025, 0.0025, 0.0075), names(lab))

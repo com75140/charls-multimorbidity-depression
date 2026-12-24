@@ -7,6 +7,8 @@ data/*
 *.sav
 outputs/**/analysis_data_with_class.csv
 outputs/**/baseline_risk_set_with_class.csv
+outputs/**/tab_nested_cv_oof_predictions.csv
+outputs/**/*.rds
 
 # ---- R artefacts -----------------------------------------------------------
 .Rhistory

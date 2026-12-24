@@ -7,8 +7,9 @@
 suppressPackageStartupMessages({
   library(pROC); library(ggplot2)
 })
-OUT <- "C:/Users/Lenovo/WorkBuddy AI/2026-11-24-08-37-23/charls_lca/output_prospective"
-CAL <- "C:/Users/Lenovo/WorkBuddy AI/2026-11-24-08-37-23/charls_lca/output_calibration"
+source("R/config.R")
+OUT <- DIR_PROSPECTIVE
+CAL <- DIR_CALIBRATION
 dir.create(CAL, showWarnings=FALSE, recursive=TRUE)
 SEED <- 20261124
 

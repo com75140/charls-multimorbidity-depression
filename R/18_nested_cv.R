@@ -5,13 +5,14 @@
 #   验证折仅用于预测。固定三类/四类方案（不在折内选类数）。
 #   同时评估加入基线 CESD-10 后的预测模型、计数非线性（限制立方样条）
 #   与 12 项原始指标岭回归参照。
-# 输出：output_strict/
+# 输出：outputs/review/strict/ (STR)
 # =============================================================================
 suppressPackageStartupMessages({
   library(poLCA); library(pROC); library(splines); library(glmnet); library(ggplot2)
 })
-OUT <- "C:/Users/Lenovo/WorkBuddy AI/2026-11-24-08-37-23/charls_lca/output_prospective"
-STR <- "C:/Users/Lenovo/WorkBuddy AI/2026-11-24-08-37-23/charls_lca/output_strict"
+source("R/config.R")
+OUT <- DIR_PROSPECTIVE
+STR <- DIR_STRICT
 dir.create(STR, showWarnings = FALSE, recursive = TRUE)
 SEED <- 20261124
 COV <- c("age","female","education","married","urban","smoking","drinking","adl","bmi")
