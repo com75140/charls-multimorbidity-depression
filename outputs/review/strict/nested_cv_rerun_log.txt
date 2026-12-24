@@ -1,0 +1,78 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+complete-case n = 2015  events = 553 
+full-fit modal class reproduction: 1 
+fold sizes: 202/202/202/202/202/201/201/201/201/201 
+fold  1 done: n_lca_train=1813 (n_train=1813) iter3=340 iter4=1419
+fold  2 done: n_lca_train=1813 (n_train=1813) iter3=403 iter4=359
+fold  3 done: n_lca_train=1813 (n_train=1813) iter3=575 iter4=1988
+fold  4 done: n_lca_train=1813 (n_train=1813) iter3=615 iter4=592
+fold  5 done: n_lca_train=1813 (n_train=1813) iter3=364 iter4=4397
+fold  6 done: n_lca_train=1814 (n_train=1814) iter3=572 iter4=810
+fold  7 done: n_lca_train=1814 (n_train=1814) iter3=394 iter4=2155
+fold  8 done: n_lca_train=1814 (n_train=1814) iter3=708 iter4=1528
+fold  9 done: n_lca_train=1814 (n_train=1814) iter3=705 iter4=2385
+fold 10 done: n_lca_train=1814 (n_train=1814) iter3=968 iter4=743
+              model    auc auc_lo auc_hi  brier  slope slope_lo slope_hi
+           cov_only 0.6013 0.5738 0.6288 0.1943 0.8113   0.5827   1.0400
+              count 0.6344 0.6073 0.6616 0.1906 0.8644   0.6761   1.0527
+       count_spline 0.6300 0.6027 0.6573 0.1912 0.8297   0.6430   1.0163
+        ind12_ridge 0.6358 0.6087 0.6630 0.1897 1.0147   0.8016   1.2278
+             class3 0.6101 0.5827 0.6374 0.1943 0.7776   0.5660   0.9892
+       count_class3 0.6315 0.6042 0.6588 0.1905 0.8412   0.6580   1.0244
+             class4 0.6188 0.5913 0.6462 0.1933 0.7871   0.5884   0.9857
+       count_class4 0.6299 0.6027 0.6571 0.1911 0.8266   0.6426   1.0107
+              bcesd 0.6659 0.6403 0.6915 0.1866 0.9104   0.7500   1.0708
+        bcesd_count 0.6795 0.6542 0.7048 0.1842 0.9170   0.7670   1.0671
+       bcesd_class3 0.6656 0.6400 0.6912 0.1869 0.8806   0.7248   1.0364
+ bcesd_count_class3 0.6780 0.6527 0.7033 0.1844 0.8998   0.7520   1.0476
+              model   comparator  delta_auc      da_lo      da_hi  p_delong
+              count     cov_only  0.0330841  0.0149116  0.0506387 3.596e-04
+              count       class3  0.0243406  0.0118464  0.0369734 1.774e-04
+       count_class3        count -0.0029178 -0.0095130  0.0036547 3.955e-01
+       count_class3       class3  0.0214228  0.0051183  0.0375388 1.049e-02
+       count_spline        count -0.0044021 -0.0069190 -0.0019425 9.715e-04
+        ind12_ridge        count  0.0014224 -0.0112568  0.0140200 8.275e-01
+             class4        count -0.0156651 -0.0280900 -0.0031943 1.427e-02
+       count_class4        count -0.0045542 -0.0105306  0.0008929 1.163e-01
+              bcesd     cov_only  0.0645367  0.0411972  0.0888253 1.106e-07
+        bcesd_count        bcesd  0.0136317  0.0028470  0.0239325 1.146e-02
+       bcesd_class3        bcesd -0.0002424 -0.0060675  0.0053427 9.348e-01
+ bcesd_count_class3  bcesd_count -0.0015065 -0.0058089  0.0027635 5.071e-01
+ bcesd_count_class3        bcesd  0.0121251  0.0008318  0.0232708 3.684e-02
+        bcesd_count        count  0.0450843  0.0256988  0.0650014 9.233e-06
+       bcesd_class3       class3  0.0555507  0.0331967  0.0779286 1.347e-06
+        bcesd_count bcesd_class3  0.0138741  0.0060230  0.0217664 5.368e-04
+ delta_brier      db_lo      db_hi
+  -0.0037355 -0.0061401 -0.0011816
+  -0.0037206 -0.0054705 -0.0018764
+  -0.0001062 -0.0010577  0.0008605
+  -0.0038268 -0.0061542 -0.0013751
+   0.0006306  0.0002901  0.0009802
+  -0.0008613 -0.0026878  0.0010104
+   0.0026991  0.0009384  0.0045325
+   0.0004921 -0.0003175  0.0013464
+  -0.0076732 -0.0112256 -0.0039800
+  -0.0024222 -0.0045498 -0.0002154
+   0.0003075 -0.0008277  0.0014971
+   0.0001966 -0.0006733  0.0010939
+  -0.0022256 -0.0044724  0.0001561
+  -0.0063599 -0.0098093 -0.0029274
+  -0.0073509 -0.0108973 -0.0037088
+  -0.0027297 -0.0042744 -0.0011059
+              model  comparator delta_slope    ds_lo    ds_hi delta_citl
+              count      class3    0.086819 -0.01171 0.180232  0.0018467
+       count_class3       count   -0.023166 -0.06657 0.019266  0.0008400
+             class4       count   -0.077315 -0.16336 0.011573  0.0007274
+        bcesd_count       bcesd    0.006639 -0.06128 0.076268  0.0001580
+ bcesd_count_class3 bcesd_count   -0.017191 -0.04345 0.007717  0.0012323
+     dc_lo    dc_hi
+ -0.008415 0.012033
+ -0.004539 0.006119
+ -0.009672 0.011257
+ -0.011552 0.012992
+ -0.004002 0.006104
+part 1 done

@@ -1,0 +1,86 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+=== (a) boundary entries (exact) ===
+k=3 probs < 0.005 or > 0.995:
+  Class 2 asthma               0.00188635
+  Class 1 memory_disease       0.00217078
+k=4 probs < 0.005 or > 0.995:
+  Class 4 lung_disease         1.00000000
+  Class 1 memory_disease       0.00207553
+k=4 prior: 0.52790 0.25565 0.16308 0.05336 
+k=3 prior: 0.55186 0.32148 0.12666 
+
+=== (b) local independence (pairs) ===
+              var1              var2 observed expected     diff     z ratio
+ digestive_disease         arthritis  0.13964  0.11322  0.02642  4.08 1.233
+            stroke    memory_disease  0.00417  0.00159  0.00258  3.16 2.617
+    kidney_disease         arthritis  0.04960  0.03910  0.01050  2.65 1.269
+     liver_disease digestive_disease  0.02835  0.02091  0.00743  2.54 1.355
+     heart_disease digestive_disease  0.09462  0.08234  0.01228  2.19 1.149
+     liver_disease    kidney_disease  0.01125  0.00790  0.00336  1.86 1.425
+            cancer     heart_disease  0.00750  0.00505  0.00245  1.69 1.485
+          diabetes digestive_disease  0.04127  0.04841 -0.00714 -1.63 0.852
+lung-asthma row:/n         var1   var2 observed expected    diff     z ratio
+ lung_disease asthma   0.0342   0.0309 0.00323 0.915   1.1
+
+=== (c) 11-indicator LCA merging lung disease and asthma ===
+class sizes: 1391/582/426 
+entropy: 0.919  prior: 0.539/0.242/0.22 
+          dyslipidemia diabetes cancer liver_disease heart_disease stroke
+class 2:          0.10     0.04   0.01          0.02          0.11   0.03
+class 3:          0.74     0.42   0.02          0.07          0.37   0.07
+class 1:          0.40     0.16   0.03          0.17          0.52   0.09
+          kidney_disease digestive_disease arthritis memory_disease resp
+class 2:            0.04              0.17      0.32           0.00 0.09
+class 3:            0.08              0.19      0.28           0.05 0.09
+class 1:            0.21              0.57      0.72           0.03 0.32
+         term     RR     lo    hi         p
+ Class 2 vs 1 0.9687 0.8016 1.171 7.421e-01
+ Class 3 vs 1 1.4362 1.2155 1.697 2.121e-05
+n complete: 2015  events: 553 
+
+=== (d) included vs excluded ===
+
+Excluded, missing covariates (n=384)                   Included (n=2,015) 
+                                 384                                 2015 
+           Lost to follow-up (n=543) 
+                                 543 
+             variable Excluded, missing covariates (n=384)
+                  age                           61.0 (9.3)
+               female                           174 (45.3)
+            education                            4.2 (2.1)
+              married                           336 (87.5)
+                urban                           141 (36.7)
+              smoking                           183 (47.7)
+             drinking                           191 (50.1)
+                  adl                            0.2 (0.7)
+                  bmi                           27.0 (1.8)
+             r3cesd10                            4.2 (2.9)
+ multimorbidity_count                            1.8 (1.4)
+ Excluded, missing covariates (n=384)_n Included (n=2,015) Included (n=2,015)_n
+                                    384         62.4 (8.6)                 2015
+                                    384         996 (49.4)                 2015
+                                    384          3.5 (1.9)                 2015
+                                    384        1775 (88.1)                 2015
+                                    384         479 (23.8)                 2015
+                                    384         883 (43.8)                 2015
+                                    381         962 (47.7)                 2015
+                                    381          0.2 (0.7)                 2015
+                                      6         25.4 (3.8)                 2015
+                                    384          4.4 (2.8)                 2015
+                                    384          1.8 (1.5)                 2015
+ Lost to follow-up (n=543) Lost to follow-up (n=543)_n
+               66.4 (10.6)                         543
+                240 (44.2)                         543
+                 3.6 (2.1)                         543
+                451 (83.1)                         543
+                196 (36.1)                         543
+                278 (51.2)                         543
+                280 (51.6)                         543
+                 0.4 (1.1)                         543
+                24.5 (4.1)                         385
+                 4.6 (2.8)                         543
+                 1.9 (1.6)                         543

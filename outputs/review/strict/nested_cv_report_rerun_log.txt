@@ -1,0 +1,177 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+=== metrics ===
+              model    auc auc_lo auc_hi  brier  slope slope_lo slope_hi
+           cov_only 0.6013 0.5738 0.6288 0.1943 0.8113   0.5827   1.0400
+              count 0.6344 0.6073 0.6616 0.1906 0.8644   0.6761   1.0527
+       count_spline 0.6300 0.6027 0.6573 0.1912 0.8297   0.6430   1.0163
+        ind12_ridge 0.6358 0.6087 0.6630 0.1897 1.0147   0.8016   1.2278
+             class3 0.6101 0.5827 0.6374 0.1943 0.7776   0.5660   0.9892
+       count_class3 0.6315 0.6042 0.6588 0.1905 0.8412   0.6580   1.0244
+             class4 0.6188 0.5913 0.6462 0.1933 0.7871   0.5884   0.9857
+       count_class4 0.6299 0.6027 0.6571 0.1911 0.8266   0.6426   1.0107
+              bcesd 0.6659 0.6403 0.6915 0.1866 0.9104   0.7500   1.0708
+        bcesd_count 0.6795 0.6542 0.7048 0.1842 0.9170   0.7670   1.0671
+       bcesd_class3 0.6656 0.6400 0.6912 0.1869 0.8806   0.7248   1.0364
+ bcesd_count_class3 0.6780 0.6527 0.7033 0.1844 0.8998   0.7520   1.0476
+
+=== diffs ===
+              model   comparator  delta_auc      da_lo      da_hi  p_delong
+              count     cov_only  0.0330841  0.0149116  0.0506387 3.596e-04
+              count       class3  0.0243406  0.0118464  0.0369734 1.774e-04
+       count_class3        count -0.0029178 -0.0095130  0.0036547 3.955e-01
+       count_class3       class3  0.0214228  0.0051183  0.0375388 1.049e-02
+       count_spline        count -0.0044021 -0.0069190 -0.0019425 9.715e-04
+        ind12_ridge        count  0.0014224 -0.0112568  0.0140200 8.275e-01
+             class4        count -0.0156651 -0.0280900 -0.0031943 1.427e-02
+       count_class4        count -0.0045542 -0.0105306  0.0008929 1.163e-01
+       count_class4       class4  0.0111109 -0.0016093  0.0237425 8.794e-02
+              bcesd     cov_only  0.0645367  0.0411972  0.0888253 1.106e-07
+        bcesd_count        bcesd  0.0136317  0.0028470  0.0239325 1.146e-02
+       bcesd_class3        bcesd -0.0002424 -0.0060675  0.0053427 9.348e-01
+ bcesd_count_class3  bcesd_count -0.0015065 -0.0058089  0.0027635 5.071e-01
+ bcesd_count_class3        bcesd  0.0121251  0.0008318  0.0232708 3.684e-02
+        bcesd_count        count  0.0450843  0.0256988  0.0650014 9.233e-06
+       bcesd_class3       class3  0.0555507  0.0331967  0.0779286 1.347e-06
+        bcesd_count bcesd_class3  0.0138741  0.0060230  0.0217664 5.368e-04
+        ind12_ridge count_spline  0.0058245 -0.0069039  0.0183279 3.745e-01
+ delta_brier      db_lo      db_hi
+  -0.0037355 -0.0061401 -0.0011816
+  -0.0037206 -0.0054705 -0.0018764
+  -0.0001062 -0.0010577  0.0008605
+  -0.0038268 -0.0061542 -0.0013751
+   0.0006306  0.0002901  0.0009802
+  -0.0008613 -0.0026878  0.0010104
+   0.0026991  0.0009384  0.0045325
+   0.0004921 -0.0003175  0.0013464
+  -0.0022070 -0.0040378 -0.0004177
+  -0.0076732 -0.0112256 -0.0039800
+  -0.0024222 -0.0045498 -0.0002154
+   0.0003075 -0.0008277  0.0014971
+   0.0001966 -0.0006733  0.0010939
+  -0.0022256 -0.0044724  0.0001561
+  -0.0063599 -0.0098093 -0.0029274
+  -0.0073509 -0.0108973 -0.0037088
+  -0.0027297 -0.0042744 -0.0011059
+  -0.0014919 -0.0033389  0.0003986
+
+=== calibration diffs ===
+              model  comparator delta_slope    ds_lo    ds_hi delta_citl
+              count      class3    0.086819 -0.01171 0.180232  0.0018467
+       count_class3       count   -0.023166 -0.06657 0.019266  0.0008400
+             class4       count   -0.077315 -0.16336 0.011573  0.0007274
+        bcesd_count       bcesd    0.006639 -0.06128 0.076268  0.0001580
+ bcesd_count_class3 bcesd_count   -0.017191 -0.04345 0.007717  0.0012323
+     dc_lo    dc_hi
+ -0.008415 0.012033
+ -0.004539 0.006119
+ -0.009672 0.011257
+ -0.011552 0.012992
+ -0.004002 0.006104
+  model decile   n events mean_pred   obs obs_lo obs_hi
+  count      1 201     32     0.127 0.159  0.112  0.217
+  count      2 202     31     0.171 0.153  0.107  0.211
+  count      3 201     46     0.197 0.229  0.173  0.293
+  count      4 202     41     0.224 0.203  0.150  0.265
+  count      5 201     48     0.248 0.239  0.182  0.304
+  count      6 202     46     0.272 0.228  0.172  0.292
+  count      7 201     71     0.300 0.353  0.287  0.424
+  count      8 202     68     0.334 0.337  0.272  0.406
+  count      9 201     84     0.382 0.418  0.349  0.489
+  count     10 202     86     0.494 0.426  0.357  0.497
+ class3      1 201     32     0.142 0.159  0.112  0.217
+ class3      2 202     38     0.184 0.188  0.137  0.249
+ class3      3 201     49     0.208 0.244  0.186  0.309
+ class3      4 202     36     0.231 0.178  0.128  0.238
+ class3      5 201     53     0.255 0.264  0.204  0.330
+ class3      6 202     51     0.278 0.252  0.194  0.318
+ class3      7 201     69     0.299 0.343  0.278  0.413
+ class3      8 202     70     0.325 0.347  0.281  0.417
+ class3      9 201     77     0.365 0.383  0.316  0.454
+ class3     10 202     78     0.467 0.386  0.319  0.457
+ threshold              model net_benefit        lo       hi
+       0.1          treat_all     0.19382  0.172319  0.21478
+       0.1           cov_only     0.19267  0.170995  0.21335
+       0.1              count     0.19145  0.169671  0.21230
+       0.1             class3     0.19211  0.170496  0.21274
+       0.1       count_class3     0.19156  0.169835  0.21219
+       0.1              bcesd     0.19438  0.172757  0.21533
+       0.1        bcesd_count     0.19531  0.173806  0.21605
+       0.1       bcesd_class3     0.19482  0.173311  0.21572
+       0.1 bcesd_count_class3     0.19614  0.174739  0.21705
+       0.2          treat_all     0.09305  0.068859  0.11663
+       0.2           cov_only     0.09801  0.075431  0.12022
+       0.2              count     0.10347  0.080893  0.12519
+       0.2             class3     0.09888  0.076548  0.12146
+       0.2       count_class3     0.10149  0.079519  0.12296
+       0.2              bcesd     0.11725  0.095533  0.13834
+       0.2        bcesd_count     0.12159  0.099752  0.14268
+       0.2       bcesd_class3     0.11638  0.095161  0.13734
+       0.2 bcesd_count_class3     0.12022  0.098759  0.14132
+       0.3          treat_all    -0.03651 -0.064162 -0.00957
+       0.3           cov_only     0.02169  0.003823  0.03907
+       0.3              count     0.04544  0.027008  0.06353
+       0.3             class3     0.03311  0.014954  0.05091
+       0.3       count_class3     0.04091  0.022402  0.05906
+       0.3              bcesd     0.05424  0.035448  0.07317
+       0.3        bcesd_count     0.05303  0.034100  0.07189
+       0.3       bcesd_class3     0.05523  0.036086  0.07444
+       0.3 bcesd_count_class3     0.05672  0.037859  0.07572
+       0.4          treat_all    -0.20926 -0.241522 -0.17783
+       0.4           cov_only     0.00248 -0.006617  0.01158
+       0.4              count     0.00562 -0.006948  0.01853
+       0.4             class3    -0.00347 -0.014557  0.00712
+       0.4       count_class3     0.01290  0.000000  0.02548
+       0.4              bcesd     0.01257 -0.002978  0.02796
+       0.4        bcesd_count     0.01621 -0.000331  0.03193
+       0.4       bcesd_class3     0.01026 -0.004963  0.02581
+       0.4 bcesd_count_class3     0.01439 -0.002155  0.02995
+
+=== DCA contrasts ===
+              model   comparator threshold      diff        lo       hi p_boot
+       count_class3        count       0.1  0.000110 -0.000221 0.000441  0.620
+       count_class3        count       0.2 -0.001985 -0.007692 0.003846  0.500
+       count_class3        count       0.3 -0.004537 -0.012478 0.002907  0.237
+       count_class3        count       0.4  0.007279  0.001158 0.013730  0.018
+              count       class3       0.1 -0.000662 -0.002702 0.000827  0.483
+              count       class3       0.2  0.004591 -0.003226 0.012286  0.240
+              count       class3       0.3  0.012336  0.001347 0.023467  0.026
+              count       class3       0.4  0.009098  0.000331 0.018201  0.044
+              count     cov_only       0.1 -0.001213 -0.003696 0.000993  0.343
+              count     cov_only       0.2  0.005459 -0.003722 0.014888  0.253
+              count     cov_only       0.3  0.023750  0.010704 0.037719  0.000
+              count     cov_only       0.4  0.003143 -0.006952 0.013565  0.581
+ bcesd_count_class3  bcesd_count       0.1  0.000827 -0.000882 0.002702  0.360
+ bcesd_count_class3  bcesd_count       0.2 -0.001365 -0.006948 0.004094  0.646
+ bcesd_count_class3  bcesd_count       0.3  0.003687 -0.002270 0.009431  0.201
+ bcesd_count_class3  bcesd_count       0.4 -0.001820 -0.008271 0.004963  0.615
+        bcesd_count        bcesd       0.1  0.000937 -0.001434 0.003253  0.422
+        bcesd_count        bcesd       0.2  0.004342 -0.003477 0.011790  0.261
+        bcesd_count        bcesd       0.3 -0.001205 -0.010351 0.007800  0.782
+        bcesd_count        bcesd       0.4  0.003639 -0.006782 0.013569  0.511
+        bcesd_count bcesd_class3       0.1  0.000496 -0.001599 0.002481  0.580
+        bcesd_count bcesd_class3       0.2  0.005211 -0.000996 0.011663  0.104
+        bcesd_count bcesd_class3       0.3 -0.002198 -0.009500 0.004681  0.535
+        bcesd_count bcesd_class3       0.4  0.005955 -0.003143 0.014392  0.207
+       count_spline        count       0.1 -0.000937 -0.002481 0.000110  0.208
+       count_spline        count       0.2 -0.001489 -0.004467 0.001737  0.388
+       count_spline        count       0.3 -0.002056 -0.006664 0.002340  0.388
+       count_spline        count       0.4 -0.000662 -0.004467 0.002978  0.711
+        ind12_ridge        count       0.1  0.001985 -0.000165 0.004578  0.080
+        ind12_ridge        count       0.2 -0.001117 -0.008561 0.006455  0.770
+        ind12_ridge        count       0.3 -0.006806 -0.017655 0.004183  0.226
+        ind12_ridge        count       0.4  0.009098  0.000327 0.018197  0.043
+Warning messages:
+1: In data.frame(threshold = thr, net_benefit = nb_app[, nm], series = lab[nm]) :
+  row names were found from a short variable and have been discarded
+2: In data.frame(threshold = thr, net_benefit = nb_app[, nm], series = lab[nm]) :
+  row names were found from a short variable and have been discarded
+3: In data.frame(threshold = thr, net_benefit = nb_app[, nm], series = lab[nm]) :
+  row names were found from a short variable and have been discarded
+4: In data.frame(threshold = thr, net_benefit = nb_app[, nm], series = lab[nm]) :
+  row names were found from a short variable and have been discarded
+
+DONE report; outputs in C:/Users/Lenovo/WorkBuddy AI/2026-11-24-08-37-23/charls_lca/output_strict 

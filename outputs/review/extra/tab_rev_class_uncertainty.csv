@@ -1,0 +1,7 @@
+"method","term","RR","lo","hi","p","note"
+"Primary modal assignment (unweighted)","Class 2 vs Class 1",1.22526952529563,1.04230986315283,1.44034462561546,0.0138077158453225,"HC3 robust SE"
+"Primary modal assignment (unweighted)","Class 3 vs Class 1",1.38450206828403,1.12414906790347,1.70515284121319,0.00220536322154725,"HC3 robust SE"
+"Posterior-probability-weighted","Class 2 vs Class 1",1.23925101166588,1.04951823596888,1.46328383565166,0.0114045043033736,"weights = posterior probability of assigned class; HC3 robust SE"
+"Posterior-probability-weighted","Class 3 vs Class 1",1.42975720111528,1.15624764394144,1.76796524935839,0.000966236913556841,"weights = posterior probability of assigned class; HC3 robust SE"
+"Pseudo-class-draw MI (M=200)","Class 2 vs Class 1",1.15065839025303,0.945103532533773,1.40092030712243,0.162390185014288,"Rubin's rules; HC3 within-draw variance; t df"
+"Pseudo-class-draw MI (M=200)","Class 3 vs Class 1",1.36376678587925,1.07852923260641,1.72444083112407,0.00961915599620506,"Rubin's rules; HC3 within-draw variance; t df"

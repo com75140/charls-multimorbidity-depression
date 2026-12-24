@@ -10,6 +10,14 @@
 #
 # Approximate wall-clock time on a laptop (4 cores): 12-20 minutes, dominated
 # by the 500-replicate bootstrap in 10b and the LCA refits in 05.
+#
+# Scripts R/13_calibration.R through R/20_diagnostics.R are the stand-alone
+# revision analyses (calibration, LCA starts, DCA bootstrap, classification
+# uncertainty, BCH, nested cross-validation, stability, diagnostics). They are
+# NOT run by this driver: each one sets its own local output paths at the top
+# of the file (OUT/STR/EXT/CAL) and is run individually, e.g.
+#   Rscript R/18_nested_cv.R && Rscript R/18b_nested_cv_report.R
+# See README.md, section "Revision analyses (scripts 13-20)".
 # ---------------------------------------------------------------------------
 
 scripts <- c(

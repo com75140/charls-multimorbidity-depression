@@ -1,0 +1,231 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+original k=3 modal matches lca_class: TRUE 
+start parallel B = 300  workers = 20 
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+[[1]]
+ [1] "poLCA"         "MASS"          "scatterplot3d" "stats"        
+ [5] "graphics"      "grDevices"     "utils"         "datasets"     
+ [9] "methods"       "base"         
+
+[[2]]
+ [1] "poLCA"         "MASS"          "scatterplot3d" "stats"        
+ [5] "graphics"      "grDevices"     "utils"         "datasets"     
+ [9] "methods"       "base"         
+
+[[3]]
+ [1] "poLCA"         "MASS"          "scatterplot3d" "stats"        
+ [5] "graphics"      "grDevices"     "utils"         "datasets"     
+ [9] "methods"       "base"         
+
+[[4]]
+ [1] "poLCA"         "MASS"          "scatterplot3d" "stats"        
+ [5] "graphics"      "grDevices"     "utils"         "datasets"     
+ [9] "methods"       "base"         
+
+[[5]]
+ [1] "poLCA"         "MASS"          "scatterplot3d" "stats"        
+ [5] "graphics"      "grDevices"     "utils"         "datasets"     
+ [9] "methods"       "base"         
+
+[[6]]
+ [1] "poLCA"         "MASS"          "scatterplot3d" "stats"        
+ [5] "graphics"      "grDevices"     "utils"         "datasets"     
+ [9] "methods"       "base"         
+
+[[7]]
+ [1] "poLCA"         "MASS"          "scatterplot3d" "stats"        
+ [5] "graphics"      "grDevices"     "utils"         "datasets"     
+ [9] "methods"       "base"         
+
+[[8]]
+ [1] "poLCA"         "MASS"          "scatterplot3d" "stats"        
+ [5] "graphics"      "grDevices"     "utils"         "datasets"     
+ [9] "methods"       "base"         
+
+[[9]]
+ [1] "poLCA"         "MASS"          "scatterplot3d" "stats"        
+ [5] "graphics"      "grDevices"     "utils"         "datasets"     
+ [9] "methods"       "base"         
+
+[[10]]
+ [1] "poLCA"         "MASS"          "scatterplot3d" "stats"        
+ [5] "graphics"      "grDevices"     "utils"         "datasets"     
+ [9] "methods"       "base"         
+
+[[11]]
+ [1] "poLCA"         "MASS"          "scatterplot3d" "stats"        
+ [5] "graphics"      "grDevices"     "utils"         "datasets"     
+ [9] "methods"       "base"         
+
+[[12]]
+ [1] "poLCA"         "MASS"          "scatterplot3d" "stats"        
+ [5] "graphics"      "grDevices"     "utils"         "datasets"     
+ [9] "methods"       "base"         
+
+[[13]]
+ [1] "poLCA"         "MASS"          "scatterplot3d" "stats"        
+ [5] "graphics"      "grDevices"     "utils"         "datasets"     
+ [9] "methods"       "base"         
+
+[[14]]
+ [1] "poLCA"         "MASS"          "scatterplot3d" "stats"        
+ [5] "graphics"      "grDevices"     "utils"         "datasets"     
+ [9] "methods"       "base"         
+
+[[15]]
+ [1] "poLCA"         "MASS"          "scatterplot3d" "stats"        
+ [5] "graphics"      "grDevices"     "utils"         "datasets"     
+ [9] "methods"       "base"         
+
+[[16]]
+ [1] "poLCA"         "MASS"          "scatterplot3d" "stats"        
+ [5] "graphics"      "grDevices"     "utils"         "datasets"     
+ [9] "methods"       "base"         
+
+[[17]]
+ [1] "poLCA"         "MASS"          "scatterplot3d" "stats"        
+ [5] "graphics"      "grDevices"     "utils"         "datasets"     
+ [9] "methods"       "base"         
+
+[[18]]
+ [1] "poLCA"         "MASS"          "scatterplot3d" "stats"        
+ [5] "graphics"      "grDevices"     "utils"         "datasets"     
+ [9] "methods"       "base"         
+
+[[19]]
+ [1] "poLCA"         "MASS"          "scatterplot3d" "stats"        
+ [5] "graphics"      "grDevices"     "utils"         "datasets"     
+ [9] "methods"       "base"         
+
+[[20]]
+ [1] "poLCA"         "MASS"          "scatterplot3d" "stats"        
+ [5] "graphics"      "grDevices"     "utils"         "datasets"     
+ [9] "methods"       "base"         
+
+elapsed 1651.6 s
+
+=== summary ===
+valid reps: 300 / 300 
+k=3 hit maxiter: 4 / 300 (1.3%)
+k=3 starts at max distribution:/n
+  1   2   3   4   5   8   9  10  11  12  13  14  15  16  17  18  19  20 
+  1   2   1   1   1   4   3   2   3   2   4   7   5  12  14  16  32 190 
+k=3 boundary any: 216 / 300 
+k=3 all 20 starts identical LL (gap<1e-6): 190 / 300 
+ARI original: mean 0.734 median 0.738 2.5-97.5% 0.517-0.93 
+ARI resample: mean 0.738 2.5-97.5% 0.524-0.929 
+cor_probs: mean 0.975 SD 0.022 
+selected k:/n
+ k3  k4  k5 
+ 78 220   2 
+selected k %:
+
+  k3   k4   k5 
+26.0 73.3  0.7 
+hit maxiter by k (k2/k4/k5): 0 17 36 
+starts at max mean (k2/k3/k4/k5): 4.99 18.35 3.71 1.8 
+prior min3 range: 0.0453-0.2876 
+bic3 range: 19936.5-21228.3 
